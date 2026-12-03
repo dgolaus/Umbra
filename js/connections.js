@@ -18,7 +18,7 @@ window.__UMBRA_CONNECTIONS = [
   {"username":"ghkmuitomassa","name":"ghkmuitomassa","verified":true,"src":"assets/frontpage/avatars/ghkmuitomassa.png"},
   {"username":"Art_Pkrl0","name":"art","verified":false,"src":"assets/frontpage/avatars/art_pkrl0.png"},
   {"username":"ssquibidyy","name":"squibidy","verified":false,"src":"assets/frontpage/avatars/ssquibidyy.png"},
-  {"username":"Gemiauzis","name":"Gemiauzis","verified":false,"src":"assets/frontpage/avatars/gemiauzis.png"},
+  {"username":"Gemiauzis","name":"Gemiauzis","verified":true,"src":"assets/frontpage/avatars/gemiauzis.png"},
   {"username":"feios","name":"feios","verified":false,"src":"assets/frontpage/avatars/feios.png"},
   {"username":"Caiobfofo","name":"Caiobfofo","verified":false,"src":"assets/frontpage/avatars/caiobfofo.png"},
   {"username":"b0rgestop","name":"borges","verified":false,"src":"assets/frontpage/avatars/b0rgestop.png"},
